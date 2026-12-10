@@ -1,26 +1,10 @@
 {
   "dealership": "Key West Ford Sales Ltd",
-  "generated_at": "2026-11-18T15:16:29",
-  "vehicle_count": 580,
+  "generated_at": "2026-12-10T03:52:11",
+  "vehicle_count": 606,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2012ToyotaSienna",
-      "vin": "5TDKK3DC2CS245103",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/e42fc88474da.html",
-      "condition": "used",
-      "price": 17995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012ToyotaSienna",
-      "vin": "5TDKK3DC2CS245103",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/7728169f6f2f.html",
-      "condition": "used",
-      "price": 17995.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2012VolkswagenBeetle",
       "vin": "3VWJX7ATXCM631256",
@@ -54,54 +38,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014FordEscape",
-      "vin": "1FMCU9J93EUC55319",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9b99304a135b.html",
-      "condition": "used",
-      "price": 8995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014FordEscape",
-      "vin": "1FMCU9J93EUC55319",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/e5a65be51aad.html",
-      "condition": "used",
-      "price": 8995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014FordF-150",
-      "vin": "1FTFW1ET6EFB22660",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/8f46480c7bcf.html",
-      "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014FordF-150",
-      "vin": "1FTFW1ET6EFB22660",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a648e000d87f.html",
-      "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015FordF-150",
-      "vin": "1FTEW1EP2FKE25734",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d26fae00dbe6.html",
-      "condition": "used",
-      "price": 24995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015FordF-150",
-      "vin": "1FTEW1EP2FKE25734",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a463f6ee3dd9.html",
-      "condition": "used",
-      "price": 24995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016FordF-150",
       "vin": "1FTEW1EG9GKF59156",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3154766be189.html",
@@ -131,6 +67,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/db0e18d50e07.html",
       "condition": "used",
       "price": 15995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016NissanNV 3500",
+      "vin": "5BZAF0AA1GN850047",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/08a5b24607bc.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016NissanNV 3500",
+      "vin": "5BZAF0AA1GN850047",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/44ef6d74f665.html",
+      "condition": "used",
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -195,22 +147,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/16ee6a26fe23.html",
       "condition": "used",
       "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017Land RoverRange Rover",
-      "vin": "SALWV2FE8HA145439",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/2cf09ab56dfa.html",
-      "condition": "used",
-      "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017Land RoverRange Rover",
-      "vin": "SALWV2FE8HA145439",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b0f6e6d45b8b.html",
-      "condition": "used",
-      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -294,22 +230,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018FordEscape",
-      "vin": "1FMCU0GD2JUC52574",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/83b37514bbb9.html",
-      "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018FordEscape",
-      "vin": "1FMCU0GD2JUC52574",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b97414b6a259.html",
-      "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018KiaForte",
       "vin": "3KPFL4A78JE269604",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9070e8db0673.html",
@@ -326,19 +246,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018Toyota4Runner",
-      "vin": "JTEBU5JRXJ5609751",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/c97cbbcc1220.html",
+      "name": "2018KiaForte",
+      "vin": "3KPFL4A77JE267228",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/31d888495c88.html",
       "condition": "used",
-      "price": 42995.0,
+      "price": 12488.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018Toyota4Runner",
-      "vin": "JTEBU5JRXJ5609751",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/fe0ade160068.html",
+      "name": "2018KiaForte",
+      "vin": "3KPFL4A77JE267228",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3b33334a5b27.html",
       "condition": "used",
-      "price": 42995.0,
+      "price": 12488.0,
       "price_currency": "CAD"
     },
     {
@@ -353,6 +273,54 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9fd346419a7b.html",
       "condition": "used",
       "price": 18995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018ToyotaRAV4",
+      "vin": "2T3RFREV1JW698971",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3971f8eb9a6b.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018ToyotaRAV4",
+      "vin": "2T3RFREV1JW698971",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/fb2d8af7c5af.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019CadillacXT5",
+      "vin": "1GYKNDRS2KZ168642",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5ebd5eb78a2d.html",
+      "condition": "used",
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019CadillacXT5",
+      "vin": "1GYKNDRS2KZ168642",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/6f35487e4f28.html",
+      "condition": "used",
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019FordExpedition",
+      "vin": "1FMJU2AT4KEA77663",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3815580b972f.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019FordExpedition",
+      "vin": "1FMJU2AT4KEA77663",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f179c8f0ce05.html",
+      "condition": "used",
+      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -373,22 +341,6 @@
     },
     {
       "name": "2019FordFusion",
-      "vin": "3FA6P0RU3KR227347",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9774d5627071.html",
-      "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019FordFusion",
-      "vin": "3FA6P0RU3KR227347",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/721d69976c3a.html",
-      "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019FordFusion",
       "vin": "3FA6P0SU4KR211393",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/47846586b284.html",
       "condition": "used",
@@ -401,6 +353,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/911023d5fdfb.html",
       "condition": "used",
       "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019FordMustang",
+      "vin": "1FA6P8TH6K5155055",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/7fb6cf6c91dd.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019FordMustang",
+      "vin": "1FA6P8TH6K5155055",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/c2c26b79bb84.html",
+      "condition": "used",
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -452,6 +420,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019FordTransit Connect",
+      "vin": "NM0LS7T28K1430835",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/bca7e3db0d55.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019FordTransit Connect",
+      "vin": "NM0LS7T28K1430835",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/67bae5a165e9.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019JeepCompass",
       "vin": "3C4NJCBB0KT809104",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/1ef7ee0d6238.html",
@@ -500,6 +484,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019RAM1500 Classic",
+      "vin": "1C6RR7FG4KS505838",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/cbc6a5f4ffce.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019RAM1500 Classic",
+      "vin": "1C6RR7FG4KS505838",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f34f42abbca6.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020FordEscape",
       "vin": "1FMCU0F63LUA17817",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/34849edf92b1.html",
@@ -516,6 +516,54 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020SubaruForester",
+      "vin": "JF2SKEJC8LH428124",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/2df7cf764760.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020SubaruForester",
+      "vin": "JF2SKEJC8LH428124",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f72bacf16d4f.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020TeslaModel 3",
+      "vin": "5YJ3E1EA9LF794377",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/1ef9635dfbb3.html",
+      "condition": "used",
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020TeslaModel 3",
+      "vin": "5YJ3E1EA9LF794377",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/32a47d826443.html",
+      "condition": "used",
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021AudiQ5",
+      "vin": "WA1FAAFY2M2023939",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9b92c04094f7.html",
+      "condition": "used",
+      "price": 30995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021AudiQ5",
+      "vin": "WA1FAAFY2M2023939",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/e3fdb907bb7b.html",
+      "condition": "used",
+      "price": 30995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021BMW3 Series",
       "vin": "3MW5R7J09M8B86178",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/0f4cae75346f.html",
@@ -529,38 +577,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/90e1303a0f6c.html",
       "condition": "used",
       "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021FordEscape",
-      "vin": "1FMCU9H67MUA41167",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5a1d6f7451e9.html",
-      "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021FordEscape",
-      "vin": "1FMCU9H67MUA41167",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f18fffdbf0d3.html",
-      "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021FordEscape",
-      "vin": "1FMCU0LZ0MUA77960",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/2ec23f23cd74.html",
-      "condition": "used",
-      "price": 24995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021FordEscape",
-      "vin": "1FMCU0LZ0MUA77960",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/dedfa36eb9d5.html",
-      "condition": "used",
-      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -613,18 +629,34 @@
     },
     {
       "name": "2021FordF-150",
-      "vin": "1FTFX1E54MKD06368",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/54d973a55c14.html",
+      "vin": "1FTFW1ED7MFA82547",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9d2943eb9329.html",
       "condition": "used",
-      "price": 37995.0,
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
       "name": "2021FordF-150",
-      "vin": "1FTFX1E54MKD06368",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/98fb76e4efca.html",
+      "vin": "1FTFW1ED7MFA82547",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5a28240553d1.html",
       "condition": "used",
-      "price": 37995.0,
+      "price": 56995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021FordF-150",
+      "vin": "1FTFW1E86MFB11460",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d579558a7730.html",
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021FordF-150",
+      "vin": "1FTFW1E86MFB11460",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/006037e4f2fe.html",
+      "condition": "used",
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -676,22 +708,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021Land RoverRange Rover",
-      "vin": "SALWR2RK4MA776012",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/cfd92672aea6.html",
-      "condition": "used",
-      "price": 53995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021Land RoverRange Rover",
-      "vin": "SALWR2RK4MA776012",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f6a557b74945.html",
-      "condition": "used",
-      "price": 53995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021MazdaCX-5",
       "vin": "JM3KFBDY4M0123414",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/fee070740588.html",
@@ -740,22 +756,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021VolkswagenJetta",
-      "vin": "3VWE57BUXMM073490",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ae731ff448c7.html",
-      "condition": "used",
-      "price": 21995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021VolkswagenJetta",
-      "vin": "3VWE57BUXMM073490",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b4b3cb4181ca.html",
-      "condition": "used",
-      "price": 21995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022AudiQ3",
       "vin": "WA1AUCF32N1097743",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/aeddfba9a978.html",
@@ -788,6 +788,34 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022FordBronco Sport",
+      "vin": "3FMCR9B67NRD85830",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/bc5f267c0398.html",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordBronco Sport",
+      "vin": "3FMCR9B67NRD85830",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ce2eff269292.html",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordBronco Sport",
+      "vin": "3FMCR9D90NRE25950",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/0381d3a639fb.html",
+      "condition": "used"
+    },
+    {
+      "name": "2022FordBronco Sport",
+      "vin": "3FMCR9D90NRE25950",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3d3a3721df6b.html",
+      "condition": "used"
+    },
+    {
       "name": "2022FordEdge",
       "vin": "2FMPK4APXNBA06482",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/803dbf655c0c.html",
@@ -804,51 +832,131 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022FordF-150",
-      "vin": "1FTFW1E80NKE27851",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5257cdfcb477.html",
+      "name": "2022FordEscape",
+      "vin": "1FMCU0LZXNUA20912",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d6221661843c.html",
       "condition": "used",
-      "price": 44995.0,
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordEscape",
+      "vin": "1FMCU0LZXNUA20912",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/613e25a150f9.html",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordEscape",
+      "vin": "1FMCU0G65NUA50125",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ef20d4ea4fd7.html",
+      "condition": "used",
+      "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordEscape",
+      "vin": "1FMCU0G65NUA50125",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d3fcef5b238a.html",
+      "condition": "used",
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
       "name": "2022FordF-150",
-      "vin": "1FTFW1E80NKE27851",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ab9329e38e57.html",
+      "vin": "1FTFW1E88NFB85772",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b4e802652ca0.html",
       "condition": "used",
-      "price": 44995.0,
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
       "name": "2022FordF-150",
-      "vin": "1FTEW1EP6NFB38128",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/0ccbcefc39f0.html",
+      "vin": "1FTFW1E88NFB85772",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/69ff83a24dbf.html",
       "condition": "used",
-      "price": 51995.0,
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
       "name": "2022FordF-150",
-      "vin": "1FTEW1EP6NFB38128",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9066dfb59b16.html",
-      "condition": "used",
-      "price": 51995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022RAM1500",
-      "vin": "1C6SRFVT0NN111170",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/7a6b38a489e0.html",
+      "vin": "1FTFW1E89NKD30390",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3536d067c75f.html",
       "condition": "used",
       "price": 39995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022RAM1500",
-      "vin": "1C6SRFVT0NN111170",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f96c47308683.html",
+      "name": "2022FordF-150",
+      "vin": "1FTFW1E89NKD30390",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f35084afcac6.html",
       "condition": "used",
       "price": 39995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordF-350",
+      "vin": "1FT8W3BT1NEC03919",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ff8254b325ce.html",
+      "condition": "used",
+      "price": 74995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordF-350",
+      "vin": "1FT8W3BT1NEC03919",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/321ca60b10ef.html",
+      "condition": "used",
+      "price": 74995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordMustang Mach-E",
+      "vin": "3FMTK3RM3NMA44184",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/51cbcfda4a50.html",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordMustang Mach-E",
+      "vin": "3FMTK3RM3NMA44184",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/290dc76bd302.html",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022GMCSierra 1500",
+      "vin": "3GTPUAEKXNG649827",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/bfdb39bd20a2.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022GMCSierra 1500",
+      "vin": "3GTPUAEKXNG649827",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/1eaa447a829c.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022HondaCivic",
+      "vin": "2HGFE2F36NH102609",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/06ac1775fb0f.html",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022HondaCivic",
+      "vin": "2HGFE2F36NH102609",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9e44bc021b74.html",
+      "condition": "used",
+      "price": 25995.0,
       "price_currency": "CAD"
     },
     {
@@ -868,19 +976,67 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023FordF-150",
-      "vin": "1FTVW1EL4PWG23996",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/aadbaa83008e.html",
+      "name": "2022ToyotaRAV4",
+      "vin": "2T3R1RFV1NC305085",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/1349ab1d35b7.html",
       "condition": "used",
-      "price": 54995.0,
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022ToyotaRAV4",
+      "vin": "2T3R1RFV1NC305085",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/7462f41feb24.html",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023FordBronco",
+      "vin": "1FMDE5DH3PLB08696",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/0fe9896b4c70.html",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023FordBronco",
+      "vin": "1FMDE5DH3PLB08696",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3e6f525d0c09.html",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023FordExplorer",
+      "vin": "1FM5K8FW9PNA04356",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/fb5189fdda38.html",
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023FordExplorer",
+      "vin": "1FM5K8FW9PNA04356",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/039c1100a235.html",
+      "condition": "used",
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
       "name": "2023FordF-150",
-      "vin": "1FTVW1EL4PWG23996",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9def2c106fdc.html",
+      "vin": "1FTEW1EP4PFA05533",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4591231f1f18.html",
       "condition": "used",
-      "price": 54995.0,
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023FordF-150",
+      "vin": "1FTEW1EP4PFA05533",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/1921f291544a.html",
+      "condition": "used",
+      "price": 52995.0,
       "price_currency": "CAD"
     },
     {
@@ -900,19 +1056,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023FordMustang Mach-E",
-      "vin": "3FMTK3R44PMA79318",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/8606e37cde5d.html",
+      "name": "2023FordF-350",
+      "vin": "1FT8W3BMXPED70789",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b9b58e9e4e31.html",
       "condition": "used",
-      "price": 38995.0,
+      "price": 95995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023FordMustang Mach-E",
-      "vin": "3FMTK3R44PMA79318",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/381fdb496d4d.html",
+      "name": "2023FordF-350",
+      "vin": "1FT8W3BMXPED70789",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b7dd5f8e7015.html",
       "condition": "used",
-      "price": 38995.0,
+      "price": 95995.0,
       "price_currency": "CAD"
     },
     {
@@ -962,34 +1118,6 @@
       "condition": "used",
       "price": 28995.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2023JeepWrangler",
-      "vin": "1C4HJXENXPW631858",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d36674880720.html",
-      "condition": "used",
-      "price": 42995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023JeepWrangler",
-      "vin": "1C4HJXENXPW631858",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9690f1254add.html",
-      "condition": "used",
-      "price": 42995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023JeepWrangler",
-      "vin": "1C4GJXAG9PW533844",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5b40741d2f22.html",
-      "condition": "used"
-    },
-    {
-      "name": "2023JeepWrangler",
-      "vin": "1C4GJXAG9PW533844",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4d1d4b46686b.html",
-      "condition": "used"
     },
     {
       "name": "2023Land RoverEvoque",
@@ -1043,13 +1171,17 @@
       "name": "2023RAM1500",
       "vin": "1C6RRFFG3PN574178",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/aeb2e30e6a3e.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2023RAM1500",
       "vin": "1C6RRFFG3PN574178",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a872d93c0206.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2023TeslaModel 3",
@@ -1065,6 +1197,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4c386d1a8c3e.html",
       "condition": "used",
       "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023Toyota4Runner",
+      "vin": "JTERU5JR5P6095339",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/2287cc4bee5f.html",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023Toyota4Runner",
+      "vin": "JTERU5JR5P6095339",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/5f4108298624.html",
+      "condition": "used",
+      "price": 64995.0,
       "price_currency": "CAD"
     },
     {
@@ -1100,20 +1248,16 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024ChevroletMalibu",
-      "vin": "1G1ZD5ST0RF160866",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b19e87abe02b.html",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
+      "name": "2024ChevroletColorado",
+      "vin": "1GCPTEEK3R1142783",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/756799604cec.html",
+      "condition": "used"
     },
     {
-      "name": "2024ChevroletMalibu",
-      "vin": "1G1ZD5ST0RF160866",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/244dd4a49091.html",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
+      "name": "2024ChevroletColorado",
+      "vin": "1GCPTEEK3R1142783",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a2a421ab1db0.html",
+      "condition": "used"
     },
     {
       "name": "2024ChevroletMalibu",
@@ -1245,22 +1389,6 @@
     },
     {
       "name": "2024ChevroletMalibu",
-      "vin": "1G1ZD5ST8RF165345",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9d6483708763.html",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024ChevroletMalibu",
-      "vin": "1G1ZD5ST8RF165345",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f457106aa678.html",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024ChevroletMalibu",
       "vin": "1G1ZD5ST4RF206022",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/d5495dc1d30c.html",
       "condition": "used",
@@ -1373,6 +1501,22 @@
     },
     {
       "name": "2024FordF-150",
+      "vin": "1FTFW3L5XRKD96022",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/15cf466592d4.html",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024FordF-150",
+      "vin": "1FTFW3L5XRKD96022",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4210adcc07cb.html",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024FordF-150",
       "vin": "1FTFW3LDXRFA40931",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9e5b51ed9d17.html",
       "condition": "used",
@@ -1385,6 +1529,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/aed945eca7d4.html",
       "condition": "used",
       "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024FordMaverick",
+      "vin": "3FTTW8M33RRA41945",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/dde9df5b749f.html",
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024FordMaverick",
+      "vin": "3FTTW8M33RRA41945",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/080d7e7245db.html",
+      "condition": "used",
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -1452,19 +1612,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024MazdaMAZDA3",
-      "vin": "JM1BPBLM1R1655581",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/c47c450100d1.html",
+      "name": "2024KiaForte",
+      "vin": "3KPF44AC4RE744526",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ecde04adc71a.html",
       "condition": "used",
-      "price": 27995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024MazdaMAZDA3",
-      "vin": "JM1BPBLM1R1655581",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f8d1fdea7064.html",
+      "name": "2024KiaForte",
+      "vin": "3KPF44AC4RE744526",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/30dd21c0c15b.html",
       "condition": "used",
-      "price": 27995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -1596,19 +1756,67 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025FordRanger",
-      "vin": "1FTER4HHXSLE23229",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3a96827dcf10.html",
+      "name": "2025ChevroletTrax",
+      "vin": "KL77LJE26SC082630",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f6e1fc73a83e.html",
       "condition": "used",
-      "price": 49995.0,
+      "price": 27995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025FordRanger",
-      "vin": "1FTER4HHXSLE23229",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b069192fbe85.html",
+      "name": "2025ChevroletTrax",
+      "vin": "KL77LJE26SC082630",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4dc9a57d2b3d.html",
       "condition": "used",
-      "price": 49995.0,
+      "price": 27995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordExplorer",
+      "vin": "1FMWK8GC3SGB88490",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f6ff405dcfea.html",
+      "condition": "used",
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordExplorer",
+      "vin": "1FMWK8GC3SGB88490",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/e2178534fde5.html",
+      "condition": "used",
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordMustang Mach-E",
+      "vin": "3FMTK1S57SMA45776",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ec23c3082f02.html",
+      "condition": "used",
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordMustang Mach-E",
+      "vin": "3FMTK1S57SMA45776",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b916c094b6d6.html",
+      "condition": "used",
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordTransit",
+      "vin": "1FTBR1C8XSKA79075",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9d5728bab309.html",
+      "condition": "used",
+      "price": 58995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordTransit",
+      "vin": "1FTBR1C8XSKA79075",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/bf3e31137220.html",
+      "condition": "used",
+      "price": 58995.0,
       "price_currency": "CAD"
     },
     {
@@ -1676,6 +1884,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026FordBronco Sport",
+      "vin": "3FMCR9BN5TRE51117",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/c0af167d9778.html",
+      "condition": "used",
+      "price": 40995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordBronco Sport",
+      "vin": "3FMCR9BN5TRE51117",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/fdcb6a0da73c.html",
+      "condition": "used",
+      "price": 40995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026FordBronco",
       "vin": "1FMEE9BP8TLA76232",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/27dfacfe4a6c.html",
@@ -1689,22 +1913,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4af66686c487.html",
       "condition": "used",
       "price": 83185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8BA6TRA70381",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/4287489dbb4f.html",
-      "condition": "used",
-      "price": 36995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8BA6TRA70381",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/c7a71a22094f.html",
-      "condition": "used",
-      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -1725,6 +1933,22 @@
     },
     {
       "name": "2026KiaCarnival",
+      "vin": "KNDNB5KA6T6165183",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b30988b36527.html",
+      "condition": "used",
+      "price": 53995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026KiaCarnival",
+      "vin": "KNDNB5KA6T6165183",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/cc27a347511f.html",
+      "condition": "used",
+      "price": 53995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026KiaCarnival",
       "vin": "KNDNB5KA4T6171886",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b5dea564104e.html",
       "condition": "used",
@@ -1737,22 +1961,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a6a3ef621fce.html",
       "condition": "used",
       "price": 53995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026KiaSportage",
-      "vin": "KNDPVDDG0T7326116",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/09d9dc2240dc.html",
-      "condition": "used",
-      "price": 44995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026KiaSportage",
-      "vin": "KNDPVDDG0T7326116",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/16180f834953.html",
-      "condition": "used",
-      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
