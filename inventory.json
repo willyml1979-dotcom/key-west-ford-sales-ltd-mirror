@@ -1,7 +1,7 @@
 {
   "dealership": "Key West Ford Sales Ltd",
-  "generated_at": "2026-12-10T03:52:11",
-  "vehicle_count": 606,
+  "generated_at": "2026-12-10T04:10:43",
+  "vehicle_count": 586,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1996,22 +1996,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025FordEscape",
-      "vin": "1FMCU0E18SUA76513",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/71a59453f76c.html",
-      "condition": "new",
-      "price": 50794.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025FordEscape",
-      "vin": "1FMCU0E18SUA76513",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bf1f78378cc7.html",
-      "condition": "new",
-      "price": 50794.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FordBronco Sport",
       "vin": "3FMCR9DA1TRE84755",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b84655a2ab6d.html",
@@ -2041,22 +2025,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/decfd60968fb.html",
       "condition": "new",
       "price": 44940.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordBronco Sport",
-      "vin": "3FMCR9DA1TRF41830",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4aab861de508.html",
-      "condition": "new",
-      "price": 53285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordBronco Sport",
-      "vin": "3FMCR9DA1TRF41830",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5e2093037236.html",
-      "condition": "new",
-      "price": 53285.0,
       "price_currency": "CAD"
     },
     {
@@ -2157,54 +2125,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTFW3L88TKD29338",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/41df37a6b18a.html",
-      "condition": "new",
-      "price": 70045.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L88TKD29338",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1b07ce8c10c1.html",
-      "condition": "new",
-      "price": 70045.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L87TKD52576",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/fc9cb0369dae.html",
-      "condition": "new",
-      "price": 79785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L87TKD52576",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a272960faa1e.html",
-      "condition": "new",
-      "price": 79785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L81TKD42870",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a01dabc2311a.html",
-      "condition": "new",
-      "price": 79785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L81TKD42870",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/358d38617b53.html",
-      "condition": "new",
-      "price": 79785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW3L87TKD57454",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1fd4a9ad1a59.html",
       "condition": "new",
@@ -2233,54 +2153,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5ffcac9ee804.html",
       "condition": "new",
       "price": 91680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD6TFA79308",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/948d6bf86a29.html",
-      "condition": "new",
-      "price": 99620.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD6TFA79308",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/505d35d209ae.html",
-      "condition": "new",
-      "price": 99620.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L82TKD63744",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6fbdc707f0d8.html",
-      "condition": "new",
-      "price": 87105.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L82TKD63744",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a5dfba8dd014.html",
-      "condition": "new",
-      "price": 87105.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L81TKD29133",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/c0916318a762.html",
-      "condition": "new",
-      "price": 76495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L81TKD29133",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/064a87e54110.html",
-      "condition": "new",
-      "price": 76495.0,
       "price_currency": "CAD"
     },
     {
@@ -2317,22 +2189,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTFW3L53TKE24072",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e6f9c2195c6e.html",
-      "condition": "new",
-      "price": 76595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L53TKE24072",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e0d512ed4038.html",
-      "condition": "new",
-      "price": 76595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW3L57TKE26892",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a3bd608d2f91.html",
       "condition": "new",
@@ -2361,22 +2217,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/287caa847b02.html",
       "condition": "new",
       "price": 81410.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD4TFB44211",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1eb43dd70afb.html",
-      "condition": "new",
-      "price": 77185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD4TFB44211",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b13bb7a5c717.html",
-      "condition": "new",
-      "price": 77185.0,
       "price_currency": "CAD"
     },
     {
@@ -2493,22 +2333,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTEW2LP8TFB67121",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ad63965f0984.html",
-      "condition": "new",
-      "price": 67535.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP8TFB67121",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/c660313ee848.html",
-      "condition": "new",
-      "price": 67535.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW3LD5TFB78187",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/fd48ca19d716.html",
       "condition": "new",
@@ -2553,22 +2377,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/19b05f5cd026.html",
       "condition": "new",
       "price": 62510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP0TKE65928",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1fdb6a549e19.html",
-      "condition": "new",
-      "price": 69570.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP0TKE65928",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d10d6dda4ca6.html",
-      "condition": "new",
-      "price": 69570.0,
       "price_currency": "CAD"
     },
     {
@@ -2621,22 +2429,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTFW3LD8TFB75817",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4e65c72efd14.html",
-      "condition": "new",
-      "price": 77810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD8TFB75817",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/32e882157f6e.html",
-      "condition": "new",
-      "price": 77810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW3L82TKE75217",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bd984ee458fd.html",
       "condition": "new",
@@ -2649,22 +2441,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/35f56bb2df49.html",
       "condition": "new",
       "price": 71820.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2KP2TKE65799",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/cf2ba2abae8c.html",
-      "condition": "new",
-      "price": 62510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2KP2TKE65799",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/60a9feb6867f.html",
-      "condition": "new",
-      "price": 62510.0,
       "price_currency": "CAD"
     },
     {
@@ -2717,22 +2493,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTEW2LP5TKE94485",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/3031198d2752.html",
-      "condition": "new",
-      "price": 69570.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP5TKE94485",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/98d83fdc5a6a.html",
-      "condition": "new",
-      "price": 69570.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTEW2LPXTKE94854",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/8fc49539808e.html",
       "condition": "new",
@@ -2761,54 +2521,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6649c4e73957.html",
       "condition": "new",
       "price": 85185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L87TFC10463",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/71084dd21423.html",
-      "condition": "new",
-      "price": 85855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3L87TFC10463",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0063d742fc28.html",
-      "condition": "new",
-      "price": 85855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD5TFC10972",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0bc4eac178ba.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD5TFC10972",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d64df19e84fd.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD9TFC06105",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bc0f60f6ca01.html",
-      "condition": "new",
-      "price": 89480.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD9TFC06105",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/07dbd82db60d.html",
-      "condition": "new",
-      "price": 89480.0,
       "price_currency": "CAD"
     },
     {
@@ -2877,22 +2589,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTFW3LD3TFC09355",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4f78865113ce.html",
-      "condition": "new",
-      "price": 88855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD3TFC09355",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/64238f0c3d92.html",
-      "condition": "new",
-      "price": 88855.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW5LD8TFC06589",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d2f69c674cb3.html",
       "condition": "new",
@@ -2909,38 +2605,6 @@
     },
     {
       "name": "2026FordF-150",
-      "vin": "1FTFW3LD4TFC27704",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/40b7d8fb9fe0.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD4TFC27704",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/949ff38d4f8e.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC29378",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ad5ea1299ac5.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC29378",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/f0f3bde6b14a.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
       "vin": "1FTFW3LDXTFC22054",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a9a61df341ee.html",
       "condition": "new",
@@ -2953,102 +2617,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/7e74050bcd6c.html",
       "condition": "new",
       "price": 77285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW1RG5TFB63405",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b789097faca5.html",
-      "condition": "new",
-      "price": 132185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW1RG5TFB63405",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ff91f625d377.html",
-      "condition": "new",
-      "price": 132185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD5TFC28470",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/39f6f5647792.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD5TFC28470",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/63b282714f52.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW1L8XTKE78502",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/31ff0d38374a.html",
-      "condition": "new",
-      "price": 68605.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW1L8XTKE78502",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b45847049337.html",
-      "condition": "new",
-      "price": 68605.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW6LD5TFC52435",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1e2dfe3f38e9.html",
-      "condition": "new",
-      "price": 110935.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW6LD5TFC52435",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/07d430d9f9e6.html",
-      "condition": "new",
-      "price": 110935.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD4TFB83036",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/13dba22555fc.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD4TFB83036",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/cf459612203b.html",
-      "condition": "new",
-      "price": 100770.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD0TFA36017",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/eeca76f9b9eb.html",
-      "condition": "new",
-      "price": 102190.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW5LD0TFA36017",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/8929314654eb.html",
-      "condition": "new",
-      "price": 102190.0,
       "price_currency": "CAD"
     },
     {
@@ -3097,70 +2665,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b5a4044f25b7.html",
       "condition": "new",
       "price": 91458.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP2TKF21951",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d96d118fb9ad.html",
-      "condition": "new",
-      "price": 69410.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP2TKF21951",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/7ff5c717f267.html",
-      "condition": "new",
-      "price": 69410.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC61196",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9bef693db334.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC61196",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/21ba0f626d24.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP7TKF21881",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/3ef0d8dcc8a0.html",
-      "condition": "new",
-      "price": 66065.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTEW2LP7TKF21881",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/abd5c3bb925a.html",
-      "condition": "new",
-      "price": 66065.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC61487",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/011a583a9359.html",
-      "condition": "new",
-      "price": 84375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordF-150",
-      "vin": "1FTFW3LD5TFC61487",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/2bd02f152a00.html",
-      "condition": "new",
-      "price": 84375.0,
       "price_currency": "CAD"
     },
     {
@@ -3244,6 +2748,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026FordF-150",
+      "vin": "1FTFW7L87TFA42234",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d399a619b148.html",
+      "condition": "new",
+      "price": 112360.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordF-150",
+      "vin": "1FTFW7L87TFA42234",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d77bcc86f5f1.html",
+      "condition": "new",
+      "price": 112360.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026FordF-350",
       "vin": "1FT8W3BM4TED99974",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/aa250a6d2426.html",
@@ -3257,38 +2777,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9b42ee43622d.html",
       "condition": "new",
       "price": 128243.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8JA9TRA51339",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e24ea61671fc.html",
-      "condition": "new",
-      "price": 47790.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8JA9TRA51339",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e00b66dff724.html",
-      "condition": "new",
-      "price": 47790.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8NA7TRA79537",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/547c0b54fc04.html",
-      "condition": "new",
-      "price": 52145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8NA7TRA79537",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a02760a6253e.html",
-      "condition": "new",
-      "price": 52145.0,
       "price_currency": "CAD"
     },
     {
@@ -3340,18 +2828,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8J35TRA95890",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bfbb430c7d9e.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FordMaverick",
-      "vin": "3FTTW8J35TRA95890",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ac5bdb9585d2.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FordMustang Mach-E",
       "vin": "3FMTK1SU5TMA24658",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/76adadc05f47.html",
@@ -3381,38 +2857,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a333c21a8b2a.html",
       "condition": "new",
       "price": 53090.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SU2TMA23371",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/04dd1ac551e8.html",
-      "condition": "new",
-      "price": 53090.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SU2TMA23371",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0ca02250a2c1.html",
-      "condition": "new",
-      "price": 53090.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK3SU4TMA05806",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6d5626269d48.html",
-      "condition": "new",
-      "price": 60010.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK3SU4TMA05806",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/3410fd68eecd.html",
-      "condition": "new",
-      "price": 60010.0,
       "price_currency": "CAD"
     },
     {
@@ -3461,22 +2905,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/87884cad0d5b.html",
       "condition": "new",
       "price": 54240.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SUXTMA26311",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/742f75ef969b.html",
-      "condition": "new",
-      "price": 54440.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SUXTMA26311",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9a279b6a1ba7.html",
-      "condition": "new",
-      "price": 54440.0,
       "price_currency": "CAD"
     },
     {
@@ -3769,6 +3197,22 @@
     },
     {
       "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3SU1TMA30078",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4b1e29f8106e.html",
+      "condition": "new",
+      "price": 58735.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3SU1TMA30078",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/649fa10a51c1.html",
+      "condition": "new",
+      "price": 58735.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
       "vin": "3FMTK3SU4TMA29829",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d6473706bab1.html",
       "condition": "new",
@@ -3881,50 +3325,274 @@
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SU8TMA24671",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/670bd5aa611a.html",
+      "vin": "3FMTK3SU0TMA04765",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1996cff97982.html",
       "condition": "new",
-      "price": 52890.0,
+      "price": 60010.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK1SU8TMA24671",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/257ad2608765.html",
+      "vin": "3FMTK3SU0TMA04765",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ab60dbb93d64.html",
       "condition": "new",
-      "price": 52890.0,
+      "price": 60010.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK4SX5TMA05278",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/718ef188755e.html",
+      "vin": "3FMTK4SX2TMA31417",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a57e8afa48a7.html",
+      "condition": "new",
+      "price": 73800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX2TMA31417",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/53071ae3dc30.html",
+      "condition": "new",
+      "price": 73800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S5XTMA14295",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/f9f4415a645a.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S5XTMA14295",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1886e0ba78ef.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S55TMA33899",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a274ea0775d6.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S55TMA33899",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1d14518dbac4.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX3TMA31362",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a645647d0ed5.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX3TMA31362",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/80ab0d84eac1.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1R45TMA09101",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/308e9a54019d.html",
+      "condition": "new",
+      "price": 48285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1R45TMA09101",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/24bd2821f66f.html",
+      "condition": "new",
+      "price": 48285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S54TMA34073",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0473af104aec.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1S54TMA34073",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4e10426a7058.html",
+      "condition": "new",
+      "price": 49090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S54TMA34098",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/c8c89902deca.html",
+      "condition": "new",
+      "price": 52220.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S54TMA34098",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1ad424da8d38.html",
+      "condition": "new",
+      "price": 52220.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX0TMA31383",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1a1ffc5ecf1d.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX0TMA31383",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9598b0d169d7.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX2TMA31398",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b88b7a0165d2.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SX2TMA31398",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5babebaf4c9c.html",
+      "condition": "new",
+      "price": 73000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK4SXXTMA06586",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0e31eb584004.html",
       "condition": "new",
       "price": 73760.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK4SX5TMA05278",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9ebd6e03c7e3.html",
+      "vin": "3FMTK4SXXTMA06586",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/56e6d304523f.html",
       "condition": "new",
       "price": 73760.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK3SU4TMA18295",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e06cf4e7f7f6.html",
+      "vin": "3FMTK1SU8TMA34374",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9decc10618cd.html",
       "condition": "new",
-      "price": 58090.0,
+      "price": 53090.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FordMustang Mach-E",
-      "vin": "3FMTK3SU4TMA18295",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9e21a8a31bf9.html",
+      "vin": "3FMTK1SU8TMA34374",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/0fe207eafca5.html",
       "condition": "new",
-      "price": 58090.0,
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1SU2TMA34435",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a8a57a625927.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1SU2TMA34435",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/57ca9304e3a5.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S50TMA33983",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a8fdd15ff23e.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S50TMA33983",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b3d68dc4b609.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S56TMA33907",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/3ea560a399ee.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S56TMA33907",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/9021e984f83f.html",
+      "condition": "new",
+      "price": 53090.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S55TMA33901",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/420502ff75c1.html",
+      "condition": "new",
+      "price": 53890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK3S55TMA33901",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5bb7867e2ccf.html",
+      "condition": "new",
+      "price": 53890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1SU0TMA34322",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/fdafc67190b8.html",
+      "condition": "new",
+      "price": 53890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang Mach-E",
+      "vin": "3FMTK1SU0TMA34322",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b0508fd2fbec.html",
+      "condition": "new",
+      "price": 53890.0,
       "price_currency": "CAD"
     },
     {
@@ -4248,6 +3916,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026FordMustang",
+      "vin": "1FA6P8CF0T5409455",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bbef5ac3a967.html",
+      "condition": "new",
+      "price": 65435.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FordMustang",
+      "vin": "1FA6P8CF0T5409455",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6b42ec468ba0.html",
+      "condition": "new",
+      "price": 65435.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026FordRanger",
       "vin": "1FTER4HH6TLE12617",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b133af0f6fcb.html",
@@ -4261,38 +3945,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/8c5279307267.html",
       "condition": "new",
       "price": 54165.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordRanger",
-      "vin": "1FTER4HH8TLE16278",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6c356c70f452.html",
-      "condition": "new",
-      "price": 52625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordRanger",
-      "vin": "1FTER4HH8TLE16278",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/29dacb89f67b.html",
-      "condition": "new",
-      "price": 52625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordRanger",
-      "vin": "1FTER4HH3TLE23476",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bc04eb160918.html",
-      "condition": "new",
-      "price": 53200.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FordRanger",
-      "vin": "1FTER4HH3TLE23476",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/d6b90f6f2580.html",
-      "condition": "new",
-      "price": 53200.0,
       "price_currency": "CAD"
     },
     {
@@ -4328,6 +3980,146 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9CN7VRE04639",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/f522312ac3cd.html",
+      "condition": "new",
+      "price": 46990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9CN7VRE04639",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4198d910e030.html",
+      "condition": "new",
+      "price": 46990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BNXVRE21453",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ff9c3c7f3d1d.html",
+      "condition": "new",
+      "price": 42065.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BNXVRE21453",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ac3b4ccd5ce1.html",
+      "condition": "new",
+      "price": 42065.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN5VRE20971",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ff88c043eab4.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN5VRE20971",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/08bd4baf0e3a.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN3VRE20368",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/37abb9b88d27.html",
+      "condition": "new",
+      "price": 43660.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN3VRE20368",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ba0ab74c1ca8.html",
+      "condition": "new",
+      "price": 43660.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN4VRE21903",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e82f4098f9f8.html",
+      "condition": "new",
+      "price": 42065.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN4VRE21903",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/39ee23602334.html",
+      "condition": "new",
+      "price": 42065.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN0VRE20232",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/31aabf81dd3a.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN0VRE20232",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6070eee6bc19.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN0VRE21056",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5e7bd8545962.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordBronco Sport",
+      "vin": "3FMCR9BN0VRE21056",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/37404fa42df9.html",
+      "condition": "new",
+      "price": 42860.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordE-Transit Cargo Van",
+      "vin": "1FTBW1YM4VKA48133",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b55edbd9faec.html",
+      "condition": "new",
+      "price": 80910.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordE-Transit Cargo Van",
+      "vin": "1FTBW1YM4VKA48133",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e50d0ec783ef.html",
+      "condition": "new",
+      "price": 80910.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordExpedition",
+      "vin": "1FMJK1M80VEA60760",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/c4c094e14b85.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FordExpedition",
+      "vin": "1FMJK1M80VEA60760",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e494d46bd553.html",
+      "condition": "new"
+    },
+    {
       "name": "2027FordExplorer",
       "vin": "1FMWK8GC4VGA27084",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/800907b978da.html",
@@ -4361,22 +4153,6 @@
     },
     {
       "name": "2027FordExplorer",
-      "vin": "1FMUK8DH7VGA28804",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/46e7aaec0995.html",
-      "condition": "new",
-      "price": 57185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordExplorer",
-      "vin": "1FMUK8DH7VGA28804",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4768bac00fb0.html",
-      "condition": "new",
-      "price": 57185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordExplorer",
       "vin": "1FMUK8KH4VGA35406",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/600b8d1803bd.html",
       "condition": "new",
@@ -4405,22 +4181,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/b1859dbceeda.html",
       "condition": "new",
       "price": 62795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordExplorer",
-      "vin": "1FMUK8KH5VGA84338",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/49d83d45b241.html",
-      "condition": "new",
-      "price": 62515.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordExplorer",
-      "vin": "1FMUK8KH5VGA84338",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/58f184916942.html",
-      "condition": "new",
-      "price": 62515.0,
       "price_currency": "CAD"
     },
     {
@@ -4517,19 +4277,15 @@
     },
     {
       "name": "2027FordF-150",
-      "vin": "1FTFW7LD2VFA04040",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/78b394154f69.html",
-      "condition": "new",
-      "price": 119430.0,
-      "price_currency": "CAD"
+      "vin": "1FTFW3L8XVFA68287",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/7f0e6824c62c.html",
+      "condition": "new"
     },
     {
       "name": "2027FordF-150",
-      "vin": "1FTFW7LD2VFA04040",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/cf3fc2af743c.html",
-      "condition": "new",
-      "price": 119430.0,
-      "price_currency": "CAD"
+      "vin": "1FTFW3L8XVFA68287",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/f91d32d1396f.html",
+      "condition": "new"
     },
     {
       "name": "2027FordF-350",
@@ -4565,34 +4321,18 @@
     },
     {
       "name": "2027FordF-350",
-      "vin": "1FT8W3BM7VEC20832",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/2a4d1c682323.html",
+      "vin": "1FT8W3BM7VEC33032",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/66e53f9f8a78.html",
       "condition": "new",
-      "price": 130960.0,
+      "price": 130710.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027FordF-350",
-      "vin": "1FT8W3BM7VEC20832",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/4aa0ebed87d7.html",
+      "vin": "1FT8W3BM7VEC33032",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5678d0ce9a5e.html",
       "condition": "new",
-      "price": 130960.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordF-350",
-      "vin": "2FT8W3BM4VBA04349",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/2afc8944efad.html",
-      "condition": "new",
-      "price": 95644.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordF-350",
-      "vin": "2FT8W3BM4VBA04349",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/c16694f9c411.html",
-      "condition": "new",
-      "price": 95644.0,
+      "price": 130710.0,
       "price_currency": "CAD"
     },
     {
@@ -4629,22 +4369,6 @@
     },
     {
       "name": "2027FordF-350",
-      "vin": "1FT8W3BM5VEC49228",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/8b925762da40.html",
-      "condition": "new",
-      "price": 100300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordF-350",
-      "vin": "1FT8W3BM5VEC49228",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ab42c647f0b3.html",
-      "condition": "new",
-      "price": 100300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordF-350",
       "vin": "1FT8W3BM7VEC43933",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/eaf3e199af4f.html",
       "condition": "new",
@@ -4676,35 +4400,83 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027FordF-350",
-      "vin": "1FT8W3DMXVEC09885",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/dc6b56492f54.html",
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8J35VRA03678",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/dc5f71fa824d.html",
       "condition": "new",
-      "price": 131349.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordF-350",
-      "vin": "1FT8W3DMXVEC09885",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/7ec25c4be691.html",
-      "condition": "new",
-      "price": 131349.0,
+      "price": 46795.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027FordMaverick",
-      "vin": "3FTTW8J31VRA03371",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ecb9afcf0b66.html",
+      "vin": "3FTTW8J35VRA03678",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/767c032cb238.html",
       "condition": "new",
-      "price": 49345.0,
+      "price": 46795.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027FordMaverick",
-      "vin": "3FTTW8J31VRA03371",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e41ab9391e56.html",
+      "vin": "3FTTW8B37VRA20061",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/01b97a33775e.html",
       "condition": "new",
-      "price": 49345.0,
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8B37VRA20061",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/1c93030c055c.html",
+      "condition": "new",
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8J31VRA19926",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/39f80a977f32.html",
+      "condition": "new",
+      "price": 44795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8J31VRA19926",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/ed840e924c71.html",
+      "condition": "new",
+      "price": 44795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8B38VRA19694",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/15f01e3feaa5.html",
+      "condition": "new",
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8B38VRA19694",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e49320cc79e4.html",
+      "condition": "new",
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8B31VRA20265",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bdf142c624fe.html",
+      "condition": "new",
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordMaverick",
+      "vin": "3FTTW8B31VRA20265",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bddff7db6faa.html",
+      "condition": "new",
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -4757,22 +4529,6 @@
     },
     {
       "name": "2027FordTransit",
-      "vin": "1FTBW2XG0VKA37180",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/70e2be4a0dd6.html",
-      "condition": "new",
-      "price": 81760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordTransit",
-      "vin": "1FTBW2XG0VKA37180",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a55f416a7edd.html",
-      "condition": "new",
-      "price": 81760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordTransit",
       "vin": "1FTYE2Y85VKA42041",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/66cf7958c14f.html",
       "condition": "new",
@@ -4785,22 +4541,6 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/25aa931813a1.html",
       "condition": "new",
       "price": 71165.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordTransit",
-      "vin": "1FTYE2Y8XVKA42682",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/fe5dd6f1b66e.html",
-      "condition": "new",
-      "price": 72265.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027FordTransit",
-      "vin": "1FTYE2Y8XVKA42682",
-      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/933fda7d2b5a.html",
-      "condition": "new",
-      "price": 72265.0,
       "price_currency": "CAD"
     },
     {
@@ -4833,6 +4573,102 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/20739b7cc579.html",
       "condition": "new",
       "price": 65820.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW1Y83VKA06636",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/762075dfebb1.html",
+      "condition": "new",
+      "price": 72250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW1Y83VKA06636",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/7f0712b45a0f.html",
+      "condition": "new",
+      "price": 72250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR1Y87VKA61100",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/3146ddbcb93f.html",
+      "condition": "new",
+      "price": 70165.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR1Y87VKA61100",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/6a932475f14f.html",
+      "condition": "new",
+      "price": 70165.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW3X86VKA55746",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/5e967560fcb6.html",
+      "condition": "new",
+      "price": 74990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW3X86VKA55746",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/408e70d81db5.html",
+      "condition": "new",
+      "price": 74990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR2C86VKA46472",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/22c086bd574c.html",
+      "condition": "new",
+      "price": 75465.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR2C86VKA46472",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/889c874adaec.html",
+      "condition": "new",
+      "price": 75465.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW2X81VKA61173",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/e8a1e53d6399.html",
+      "condition": "new",
+      "price": 79805.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBW2X81VKA61173",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/a57f672ad2ae.html",
+      "condition": "new",
+      "price": 79805.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR2C80VKA60786",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/88e4110a8d59.html",
+      "condition": "new",
+      "price": 75765.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FordTransit",
+      "vin": "1FTBR2C80VKA60786",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/new/bc0f67ac43d9.html",
+      "condition": "new",
+      "price": 75765.0,
       "price_currency": "CAD"
     }
   ]
