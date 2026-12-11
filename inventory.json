@@ -1,7 +1,7 @@
 {
   "dealership": "Key West Ford Sales Ltd",
-  "generated_at": "2026-12-10T04:10:43",
-  "vehicle_count": 586,
+  "generated_at": "2026-12-11T01:02:13",
+  "vehicle_count": 592,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -51,6 +51,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/8f5d35d2ec45.html",
       "condition": "used",
       "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016GMCYukon Denali",
+      "vin": "1GKS2CKJ4GR249910",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/653a399ac56e.html",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016GMCYukon Denali",
+      "vin": "1GKS2CKJ4GR249910",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/591b5c73fdce.html",
+      "condition": "used",
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -896,6 +912,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022FordF-150",
+      "vin": "1FTFW1ED6NFA32160",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/9dff1163350c.html",
+      "condition": "used",
+      "price": 46995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022FordF-150",
+      "vin": "1FTFW1ED6NFA32160",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/a7fc8a71d049.html",
+      "condition": "used",
+      "price": 46995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022FordF-350",
       "vin": "1FT8W3BT1NEC03919",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/ff8254b325ce.html",
@@ -1360,7 +1392,7 @@
       "vin": "1G1ZD5STXRF205862",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b9bf77ed78d9.html",
       "condition": "used",
-      "price": 22995.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -1368,7 +1400,7 @@
       "vin": "1G1ZD5STXRF205862",
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/f8040b718626.html",
       "condition": "used",
-      "price": 22995.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -1801,6 +1833,22 @@
       "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b916c094b6d6.html",
       "condition": "used",
       "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordRanger",
+      "vin": "1FTER4HHXSLE23229",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/3a96827dcf10.html",
+      "condition": "used",
+      "price": 47995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025FordRanger",
+      "vin": "1FTER4HHXSLE23229",
+      "url": "https://willyml1979-dotcom.github.io/key-west-ford-sales-ltd-mirror/used/b069192fbe85.html",
+      "condition": "used",
+      "price": 47995.0,
       "price_currency": "CAD"
     },
     {
